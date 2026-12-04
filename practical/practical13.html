@@ -1,1 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box Model &amp; box-sizing Card — Arpit Rana (2610990735)</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2ff;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    .service-card {
+      width: 360px;
+      height: auto;
+      padding: 20px;
+      margin: 0 auto;
+      border: 3px solid #3730a3;
+      border-radius: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 6px 16px rgba(55, 48, 163, 0.12);
+    }
+
+    .service-card h2 {
+      margin-top: 0;
+      color: #1e1b4b;
+    }
+
+    .meta {
+      background: #e0e7ff;
+      padding: 10px;
+      border-radius: 6px;
+      margin: 12px 0;
+      font-size: 0.92rem;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      background: #4338ca;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="service-card">
+    <h2>Web Lab Kit Pro</h2>
+    <p>Starter template &amp; layout guide for 26CSE0106 lab experiments.</p>
+    <div class="meta">
+      <div><strong>Student:</strong> Arpit Rana</div>
+      <div><strong>Roll No:</strong> 2610990735</div>
+      <div><strong>Email:</strong> arpit0735.becse26@chitkara.edu.in</div>
+      <div><strong>Batch:</strong> CSE Core, Sem 1, Chitkara Univ.</div>
+    </div>
+    <a class="cta-btn" href="mailto:arpit0735.becse26@chitkara.edu.in">Request Kit</a>
+  </div>
+</body>
+</html>
