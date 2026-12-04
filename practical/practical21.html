@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optimized Event Page — Chitkara CSE Core</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #0f172a; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+    .banner { background: #0f172a; color: #ffffff; padding: 1.5rem; border-radius: 8px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+    .tile { background: #ffffff; padding: 1rem; border-radius: 8px; border: 1px solid #e2e8f0; }
+    .tile img { width: 100%; height: auto; border-radius: 4px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="banner">
+      <h1>CSE Core Event Showcase (Optimized)</h1>
+      <p>Arpit Rana (2610990735) &bull; arpit0735.becse26@chitkara.edu.in &bull; Chitkara University, Sem 1</p>
+    </header>
 
+    <main class="gallery">
+      <article class="tile">
+        <img src="https://via.placeholder.com/600x360/1e293b/ffffff?text=Keynote+Session" alt="Keynote session stage at Chitkara University" width="600" height="360" loading="eager" />
+        <h2>Keynote Talk</h2>
+        <p>Above-the-fold banner image loads eagerly with explicit dimensions.</p>
+      </article>
+
+      <article class="tile">
+        <img src="https://via.placeholder.com/600x360/0f766e/ffffff?text=Coding+Sprint" alt="Students participating in a coding sprint" width="600" height="360" loading="lazy" />
+        <h2>Coding Sprint</h2>
+        <p>Below-the-fold image uses <code>loading="lazy"</code> to save initial bandwidth.</p>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
