@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox Product Catalogue — Arpit Rana (2610990735)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 1.5rem; background: #f8fafc; color: #0f172a; }
+    header { text-align: center; margin-bottom: 1.5rem; }
+    .catalogue {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.25rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .item-card {
+      flex: 1 1 260px;
+      max-width: 320px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .item-card h3 { margin-top: 0; color: #0f172a; }
+    .price { font-weight: bold; color: #15803d; margin: 0.75rem 0; }
+    .btn { align-self: flex-start; padding: 0.5rem 0.9rem; background: #0f172a; color: #ffffff; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campus Tech &amp; Study Catalogue</h1>
+    <p>Curated by Arpit Rana (2610990735) &bull; CSE Core, Semester 1, Chitkara University</p>
+  </header>
 
+  <main class="catalogue">
+    <article class="item-card">
+      <div>
+        <h3>Mechanical Keyboard</h3>
+        <p>Tactile switches suited for long coding and lab practice sessions.</p>
+      </div>
+      <div>
+        <div class="price">&#8377;2,499</div>
+        <a class="btn" href="mailto:arpit0735.becse26@chitkara.edu.in?subject=Keyboard">Inquire</a>
+      </div>
+    </article>
+
+    <article class="item-card">
+      <div>
+        <h3>USB-C Hub</h3>
+        <p>Multi-port adapter with HDMI, USB 3.0, and card reader support.</p>
+      </div>
+      <div>
+        <div class="price">&#8377;1,299</div>
+        <a class="btn" href="mailto:arpit0735.becse26@chitkara.edu.in?subject=USB-C%20Hub">Inquire</a>
+      </div>
+    </article>
+
+    <article class="item-card">
+      <div>
+        <h3>Laptop Stand</h3>
+        <p>Adjustable aluminum riser for better posture during study hours.</p>
+      </div>
+      <div>
+        <div class="price">&#8377;999</div>
+        <a class="btn" href="mailto:arpit0735.becse26@chitkara.edu.in?subject=Laptop%20Stand">Inquire</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
