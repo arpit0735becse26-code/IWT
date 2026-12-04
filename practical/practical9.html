@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chitkara Student Portal — UI/UX Layout | Arpit Rana</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f4f6f9; color: #1e293b; }
+    header { background: #0f172a; color: #ffffff; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.25rem; font-weight: 500; }
+    nav a:hover { color: #38bdf8; }
+    .container { max-width: 960px; margin: 2rem auto; padding: 0 1.25rem; }
+    .card { background: #ffffff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); }
+    .feedback { padding: 0.75rem 1rem; border-radius: 6px; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; margin-top: 1rem; }
+    label { display: block; margin-top: 0.75rem; font-weight: 600; }
+    input, textarea { width: 100%; padding: 0.6rem; margin-top: 0.35rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+    button { margin-top: 1rem; padding: 0.65rem 1.25rem; border: none; border-radius: 6px; background: #2563eb; color: #ffffff; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    footer { text-align: center; padding: 1.5rem; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Chitkara University Student Portal</h1>
+      <small>CSE Core &bull; Semester 1</small>
+    </div>
+    <nav aria-label="Primary Navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#support">Helpdesk</a>
+    </nav>
+  </header>
 
+  <main class="container">
+    <section id="dashboard" class="card">
+      <h2>Welcome, Arpit Rana</h2>
+      <p><strong>Roll Number:</strong> 2610990735 &nbsp;|&nbsp; <strong>Email:</strong> arpit0735.becse26@chitkara.edu.in</p>
+      <p>Clear hierarchy, high-contrast text, and predictable navigation help reduce cognitive load and make everyday tasks faster.</p>
+      <div class="feedback" role="status">
+        <strong>Status:</strong> Enrolled in CSE Core, Semester 1 (26CSE0106 active).
+      </div>
+    </section>
+
+    <section id="courses" class="card">
+      <h2>Current Semester Summary</h2>
+      <p>Program: B.E. Computer Science &amp; Engineering (CSE Core) &mdash; Semester 1 at Chitkara University.</p>
+      <button type="button" onclick="alert('Course 26CSE0106: Introduction to Web Technologies')">View Course 26CSE0106</button>
+    </section>
+
+    <section id="support" class="card">
+      <h2>Quick Feedback / Helpdesk</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block';">
+        <label for="topic">Subject</label>
+        <input id="topic" type="text" value="Lab 17-18 UI/UX Check" required />
+
+        <label for="details">Message</label>
+        <textarea id="details" rows="3" required>Submitted by Arpit Rana (2610990735)</textarea>
+
+        <button type="submit">Send Feedback</button>
+      </form>
+      <p id="msg" class="feedback" style="display: none;">Feedback received for Arpit Rana (2610990735).</p>
+    </section>
+  </main>
+
+  <footer>
+    Chitkara University &bull; CSE Core, Semester 1 &bull; Arpit Rana (2610990735)
+  </footer>
+</body>
+</html>
