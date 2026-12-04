@@ -1,0 +1,14 @@
+
+.external-box {
+  background-color: #f8fafc;
+  border-left: 4px solid #0f766e;
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+  border-radius: 4px;
+}
+
+.external-box h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  color: #0f766e;
+}
