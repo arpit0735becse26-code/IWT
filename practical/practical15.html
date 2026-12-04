@@ -1,1 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chitkara Campus News — Responsive Portal</title>
+  <style>
+    :root { font-size: 16px; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, serif; background: #f9fafb; color: #111827; }
 
+    .hero {
+      min-height: 28vh;
+      width: 100vw;
+      max-width: 100%;
+      background: #111827;
+      color: #ffffff;
+      padding: 2rem 5vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero h1 { margin: 0 0 0.5rem; font-size: clamp(1.5rem, 3vw, 2.5rem); }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      padding: 1.5rem 5vw;
+    }
+
+    .story {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      padding: 1.25rem;
+    }
+
+    /* Tablet breakpoint */
+    @media (min-width: 600px) {
+      .news-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* Desktop breakpoint */
+    @media (min-width: 992px) {
+      .news-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Chitkara CSE Core Dispatch</h1>
+    <p>Reporter: Arpit Rana (Roll: 2610990735) &bull; arpit0735.becse26@chitkara.edu.in &bull; Semester 1</p>
+  </header>
+
+  <main class="news-grid">
+    <article class="story">
+      <h2>Web Tech Lab Progress</h2>
+      <p>Semester 1 students complete HTML5 and CSS3 layouts under course 26CSE0106 at Chitkara University.</p>
+    </article>
+    <article class="story">
+      <h2>Responsive Design Focus</h2>
+      <p>Layouts adapt smoothly across mobile screens, tablets, and wide desktop monitors using media queries.</p>
+    </article>
+    <article class="story">
+      <h2>Student Desk</h2>
+      <p>Submitted by Arpit Rana (2610990735), CSE Core, Semester 1, Chitkara University.</p>
+    </article>
+  </main>
+</body>
+</html>
