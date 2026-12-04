@@ -1,1 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 21–22: CSS Types, Units &amp; Typography — Arpit Rana</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Internal CSS */
+    body {
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #1e293b;
+      max-width: 820px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .internal-card {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin-top: 1rem;
+    }
+    .rem-note { font-size: 1.125rem; letter-spacing: 0.3px; }
+    .em-note { font-size: 0.95em; font-style: italic; }
+  </style>
+</head>
+<body>
+  <!-- Inline CSS example on heading -->
+  <h1 style="color: #991b1b; font-size: 2rem; margin-bottom: 0.5rem;">
+    CSS Styling Demo &mdash; Arpit Rana
+  </h1>
+  <p style="color: #475569; font-size: 1rem;">
+    Roll No: <strong>2610990735</strong> | Email: <strong>arpit0735.becse26@chitkara.edu.in</strong> | CSE Core, Sem 1, Chitkara University
+  </p>
 
+  <section class="internal-card">
+    <h2>Internal CSS &amp; Typography Units</h2>
+    <p class="rem-note">This paragraph uses <code>rem</code> units for consistent scaling relative to the root font size.</p>
+    <p class="em-note">This note uses <code>em</code> units relative to its parent container.</p>
+  </section>
+
+  <section class="external-box">
+    <h2>External CSS (<code>styles.css</code>)</h2>
+    <p>Styled via an external stylesheet linked in the <code>&lt;head&gt;</code> for Chitkara University CSE Core.</p>
+  </section>
+</body>
+</html>
