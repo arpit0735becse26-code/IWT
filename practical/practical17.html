@@ -1,1 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Transforms, Transitions &amp; Animations — Arpit Rana</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; background: #0f172a; color: #f8fafc; }
 
+    @keyframes pulseBadge {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .live-badge {
+      display: inline-block;
+      background: #ef4444;
+      color: #ffffff;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      animation: pulseBadge 2s infinite ease-in-out;
+    }
+
+    .anim-card {
+      margin-top: 1.5rem;
+      max-width: 380px;
+      background: #1e293b;
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .anim-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .anim-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.1rem;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .anim-btn:hover {
+      background: #7dd3fc;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+<body>
+  <span class="live-badge">CSE Core &bull; Sem 1</span>
+  <div class="anim-card">
+    <h2>Arpit Rana</h2>
+    <p>Roll No: 2610990735</p>
+    <p>Email: arpit0735.becse26@chitkara.edu.in</p>
+    <p>Chitkara University</p>
+    <a class="anim-btn" href="mailto:arpit0735.becse26@chitkara.edu.in">Get in Touch</a>
+  </div>
+</body>
+</html>
