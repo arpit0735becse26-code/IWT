@@ -1,1 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Portal — Chitkara University</title>
+</head>
+<body>
+  <header>
+    <h1>Chitkara University — Online Student Registration Form</h1>
+    <p>Department: CSE Core | Semester: 1</p>
+  </header>
 
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student Information</legend>
+
+        <p>
+          <label for="fullName">Full Name:</label><br />
+          <input type="text" id="fullName" name="fullName" value="Arpit Rana" placeholder="Enter full name" />
+        </p>
+
+        <p>
+          <label for="rollNo">Roll Number:</label><br />
+          <input type="text" id="rollNo" name="rollNo" value="2610990735" placeholder="Enter roll number" />
+        </p>
+
+        <p>
+          <label for="email">University Email:</label><br />
+          <input type="email" id="email" name="email" value="arpit0735.becse26@chitkara.edu.in" placeholder="name@chitkara.edu.in" />
+        </p>
+
+        <p>
+          <label for="password">Create Portal Password:</label><br />
+          <input type="password" id="password" name="password" placeholder="Enter password" />
+        </p>
+
+        <p>
+          <span>Gender:</span><br />
+          <input type="radio" id="genderMale" name="gender" value="Male" checked />
+          <label for="genderMale">Male</label>
+          <input type="radio" id="genderFemale" name="gender" value="Female" />
+          <label for="genderFemale">Female</label>
+          <input type="radio" id="genderOther" name="gender" value="Other" />
+          <label for="genderOther">Other</label>
+        </p>
+
+        <p>
+          <label for="department">Department:</label><br />
+          <select id="department" name="department">
+            <option value="CSE Core" selected>CSE Core</option>
+            <option value="CSE AI & ML">CSE AI &amp; ML</option>
+            <option value="ECE">ECE</option>
+            <option value="Mechanical">Mechanical</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="semester">Semester:</label><br />
+          <select id="semester" name="semester">
+            <option value="1" selected>Semester 1</option>
+            <option value="2">Semester 2</option>
+            <option value="3">Semester 3</option>
+          </select>
+        </p>
+
+        <p>
+          <span>Selected Subjects / Interests:</span><br />
+          <input type="checkbox" id="subWeb" name="subjects" value="26CSE0106" checked />
+          <label for="subWeb">Introduction to Web Technologies (26CSE0106)</label><br />
+          <input type="checkbox" id="subMath" name="subjects" value="Math" checked />
+          <label for="subMath">Engineering Mathematics</label><br />
+          <input type="checkbox" id="subLinux" name="subjects" value="Linux" />
+          <label for="subLinux">Linux &amp; Git</label>
+        </p>
+
+        <p>
+          <label for="remarks">Additional Notes / Address:</label><br />
+          <textarea id="remarks" name="remarks" rows="4" cols="45" placeholder="Enter any remarks or correspondence address...">CSE Core Semester 1 student at Chitkara University.</textarea>
+        </p>
+
+        <p>
+          <button type="submit">Submit Registration</button>
+          <button type="reset">Reset Form</button>
+        </p>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>Chitkara University | Arpit Rana (2610990735) &mdash; arpit0735.becse26@chitkara.edu.in</p>
+  </footer>
+</body>
+</html>
