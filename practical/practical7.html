@@ -1,1 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Validated Student Registration — Chitkara University</title>
+</head>
+<body>
+  <header>
+    <h1>Validated Student Registration Portal</h1>
+    <p>Chitkara University &mdash; CSE Core, Semester 1</p>
+  </header>
 
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Validated Student Details</legend>
+
+        <p>
+          <label for="studentName">Full Name (3–50 letters):</label><br />
+          <input
+            type="text"
+            id="studentName"
+            name="studentName"
+            value="Arpit Rana"
+            required
+            minlength="3"
+            maxlength="50"
+            pattern="[A-Za-z ]+"
+            title="Use letters and spaces only (3 to 50 characters)."
+          />
+        </p>
+
+        <p>
+          <label for="rollNumber">Roll Number (10 digits):</label><br />
+          <input
+            type="text"
+            id="rollNumber"
+            name="rollNumber"
+            value="2610990735"
+            required
+            minlength="10"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            title="Enter a valid 10-digit roll number."
+          />
+        </p>
+
+        <p>
+          <label for="studentEmail">University Email:</label><br />
+          <input
+            type="email"
+            id="studentEmail"
+            name="studentEmail"
+            value="arpit0735.becse26@chitkara.edu.in"
+            required
+            maxlength="100"
+            placeholder="arpit0735.becse26@chitkara.edu.in"
+          />
+        </p>
+
+        <p>
+          <label for="studentPass">Password (min 8 characters):</label><br />
+          <input
+            type="password"
+            id="studentPass"
+            name="studentPass"
+            required
+            minlength="8"
+            maxlength="64"
+            placeholder="At least 8 characters"
+          />
+        </p>
+
+        <p>
+          <label for="semNum">Semester (1 to 8):</label><br />
+          <input
+            type="number"
+            id="semNum"
+            name="semNum"
+            value="1"
+            min="1"
+            max="8"
+            step="1"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="phone">Contact Number (10 digits):</label><br />
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            minlength="10"
+            maxlength="10"
+            placeholder="9876543210"
+            title="Enter a 10-digit mobile number."
+          />
+        </p>
+
+        <p>
+          <input type="checkbox" id="confirmInfo" name="confirmInfo" required />
+          <label for="confirmInfo">I confirm that the above details for Arpit Rana (2610990735) are accurate.</label>
+        </p>
+
+        <p>
+          <button type="submit">Register Student</button>
+          <button type="reset">Clear</button>
+        </p>
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>
