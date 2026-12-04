@@ -1,1 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs 1–2: HTTP & DevTools Lab — Arpit Rana (2610990735)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
+    code, pre { background: #f4f4f4; padding: 0.2rem 0.4rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Client-Server Architecture &amp; HTTP Inspection</h1>
+  <p><strong>Student:</strong> Arpit Rana | <strong>Roll No:</strong> 2610990735 | <strong>Email:</strong> arpit0735.becse26@chitkara.edu.in</p>
+  <p><strong>Program:</strong> B.E. CSE Core, Semester 1, Chitkara University</p>
 
+  <h2>Checklist for DevTools Observation</h2>
+  <ol>
+    <li>Open <strong>DevTools (F12) &rarr; Network</strong> tab and reload the page.</li>
+    <li>Check the <strong>Status Code</strong> (e.g., <code>200</code>) and <strong>Method</strong> (<code>GET</code>).</li>
+    <li>Inspect <strong>Request Headers</strong> and <strong>Response Headers</strong> (<code>Content-Type</code>).</li>
+    <li>Test fetching a sample JSON endpoint from the browser <strong>Console</strong>:
+      <pre>fetch("https://jsonplaceholder.typicode.com/todos/1")
+  .then(res =&gt; { console.log("Status:", res.status); return res.json(); })
+  .then(data =&gt; console.log("Payload:", data));</pre>
+    </li>
+  </ol>
+</body>
+</html>
