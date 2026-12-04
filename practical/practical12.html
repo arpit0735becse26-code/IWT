@@ -1,1 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile — Selectors, Specificity &amp; Inheritance | Arpit Rana</title>
+  <style>
+    /* Element selector & inheritance */
+    body {
+      font-family: Arial, sans-serif;
+      color: #1f2937;
+      background: #f3f4f6;
+      margin: 2rem;
+    }
 
+    /* Class selector */
+    .profile-card {
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      max-width: 650px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      background: #dbeafe;
+      color: #1e40af;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    /* Attribute selector */
+    a[href^="mailto:"] {
+      color: #b91c1c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* Combined / descendant selector */
+    .profile-card p strong {
+      color: #111827;
+    }
+
+    /* ID selector (higher specificity than class/element) */
+    #student-roll {
+      color: #047857;
+      font-weight: bold;
+    }
+
+    /* Higher specificity than .badge alone */
+    .profile-card .badge.highlight {
+      background: #fef3c7;
+      color: #92400e;
+    }
+  </style>
+</head>
+<body>
+  <article class="profile-card">
+    <h1>Student Profile</h1>
+    <span class="badge highlight">CSE Core &bull; Semester 1</span>
+
+    <p><strong>Name:</strong> Arpit Rana</p>
+    <p><strong>Roll Number:</strong> <span id="student-roll">2610990735</span></p>
+    <p><strong>Email:</strong> <a href="mailto:arpit0735.becse26@chitkara.edu.in">arpit0735.becse26@chitkara.edu.in</a></p>
+    <p><strong>University:</strong> Chitkara University</p>
+    <p><strong>Specificity Note:</strong> ID (<code>#student-roll</code>) and compound class selectors override single-class or element rules.</p>
+  </article>
+</body>
+</html>
