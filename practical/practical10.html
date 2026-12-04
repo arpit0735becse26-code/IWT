@@ -1,1 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessible Student Portal — Arpit Rana (2610990735)</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0 1.5rem 2rem; color: #111827; background: #ffffff; }
+    .skip-link { position: absolute; left: -9999px; background: #111827; color: #ffffff; padding: 0.5rem 1rem; z-index: 100; }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+    :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+    header, nav, main, footer { max-width: 900px; margin: 1.25rem auto; }
+    nav a { margin-right: 1rem; color: #1d4ed8; font-weight: bold; }
+    .field { margin-bottom: 1rem; }
+    label { display: block; font-weight: bold; margin-bottom: 0.25rem; }
+    input, select { padding: 0.5rem; font-size: 1rem; width: 100%; max-width: 420px; }
+    button { padding: 0.6rem 1.2rem; font-size: 1rem; background: #1d4ed8; color: #ffffff; border: none; border-radius: 4px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <header>
+    <h1>Accessible Student Profile &amp; Portal</h1>
+    <p>Chitkara University &mdash; CSE Core, Semester 1</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#student-card">Student Profile</a>
+    <a href="#update-form">Update Preferences</a>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <section id="student-card" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Student Details</h2>
+      <img
+        src="https://via.placeholder.com/140x140/1e3a8a/ffffff?text=Arpit+Rana"
+        alt="Profile badge for Arpit Rana, Roll Number 2610990735"
+        width="140"
+        height="140"
+      />
+      <p><strong>Name:</strong> Arpit Rana</p>
+      <p><strong>Roll Number:</strong> 2610990735</p>
+      <p><strong>Email:</strong> arpit0735.becse26@chitkara.edu.in</p>
+      <p><strong>Department &amp; Semester:</strong> CSE Core, Semester 1, Chitkara University</p>
+    </section>
+
+    <section id="update-form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessibility &amp; Notification Settings</h2>
+      <form action="#" method="post">
+        <div class="field">
+          <label for="acc-name">Full Name</label>
+          <input id="acc-name" name="acc-name" type="text" value="Arpit Rana" required />
+        </div>
+
+        <div class="field">
+          <label for="acc-email">Email Address</label>
+          <input id="acc-email" name="acc-email" type="email" value="arpit0735.becse26@chitkara.edu.in" required />
+        </div>
+
+        <div class="field">
+          <label for="text-scale">Preferred Text Scale</label>
+          <select id="text-scale" name="text-scale">
+            <option value="100" selected>Standard (100%)</option>
+            <option value="125">Large (125%)</option>
+            <option value="150">Extra Large (150%)</option>
+          </select>
+        </div>
+
+        <button type="submit">Save Preferences</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Chitkara University &bull; CSE Core, Semester 1 &bull; Arpit Rana (2610990735)</p>
+  </footer>
+</body>
+</html>
